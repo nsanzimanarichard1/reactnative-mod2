@@ -1,6 +1,7 @@
-import { View, Text, StyleSheet } from 'react-native'
+import { View, Text, StyleSheet , Pressable} from 'react-native'
 import { Image } from 'expo-image'
 import discountImage from '@/assets/images/myImage/images.jpg'
+import { Link } from 'expo-router'
 
 const App = () => {
   return (
@@ -11,6 +12,12 @@ const App = () => {
         contentFit="cover"
       />
       <Text style={styles.text}>TwungukaneApp</Text>
+
+      <Link href="/contact">
+            <Pressable style={styles.button}>
+                <Text style={styles.buttonText}>Contact</Text>
+            </Pressable>
+        </Link>
     </View>
   )
 }
@@ -22,7 +29,7 @@ const styles = StyleSheet.create({
         flex: 1,
         justifyContent: 'center',
         alignItems: 'center',
-        backgroundColor: '#54b3f2',
+        backgroundColor: 'rgb(244, 247, 249)',
     },
     image: {
         ...StyleSheet.absoluteFillObject,
@@ -30,7 +37,29 @@ const styles = StyleSheet.create({
 
     text: {
         fontSize: 30,
-        color: '#f2f0f9',
+        color: '#147971',
         fontWeight: 'bold',
     },
+
+    button: {
+      backgroundColor: '#dce3e8',
+      color: '#fff',
+      borderRadius: 5,
+      padding: 5,
+      height: 40,
+      width: 100,
+      textAlign: 'center',
+      marginTop: 30,
+
+    },
+    buttonText: {
+      color: '#17927f',
+      fontWeight: 'bold',
+      fontSize: 16,
+      textAlign: 'center',
+      padding: 5,
+
+    },
+
+
 })
