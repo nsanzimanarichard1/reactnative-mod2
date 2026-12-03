@@ -1,8 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native'
-import {Link} from 'expo-router'
 
-
-const contact = () => {
+const Contact = () => {
   return (
     <View style={styles.container}>
        <Text style={styles.text}>Contact Message</Text>
@@ -13,22 +11,24 @@ const contact = () => {
   )
 }
 
-export default contact
+export default Contact
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    textAlign: 'center',
-    flexDirection: 'column',
-    marginTop: 50,
-    sccreen: "full",
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#235d5d',
 
   },
   text:{
     color: '#dae8f1',
     fontSize: 20,
     fontWeight: 'bold',
-    fontFamily: 'Arial',
+    padding: 10,
+    
+    
+    
 
   }
 })

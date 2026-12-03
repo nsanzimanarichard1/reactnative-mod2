@@ -13,11 +13,11 @@ const App = () => {
       />
       <Text style={styles.text}>TwungukaneApp</Text>
 
-      <Link href="/contact">
-            <Pressable style={styles.button}>
-                <Text style={styles.buttonText}>Contact</Text>
-            </Pressable>
-        </Link>
+      <Link href="/contact" asChild>
+        <Pressable style={styles.button} accessibilityRole="button">
+          <Text style={styles.buttonText}>Contact</Text>
+        </Pressable>
+      </Link>
     </View>
   )
 }
